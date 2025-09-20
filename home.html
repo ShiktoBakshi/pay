@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pay Home</title>
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <main class="flex justify-center">
+  <div class="mockup-phone">
+  <div class="mockup-phone-camera"></div>
+  <div class="mockup-phone-display text-whi0e grid place-content-center bg-neutral-900">
+    <div class="stats shadow bg-amber-100">
+  <div class="stat">
+    <div class="stat-title text-center font-bold ">Account Balance</div>
+    <div id="account-balance" class="stat-value text-center">89400</div>
+ 
+  </div>
+  
+</div>
+<div class="divider divider-primary "></div>
+<div class="flex gap-2.5">
+  <button id="show-add-btn" class="btn btn-larg">Add Money</button>
+<button id="show-out-btn" class="btn btn-larg">Cash Out</button>
+</div>
+   <div class="divider divider-primary "></div>
+<div>
+  <!-- Add Money -->
+  <div id="add-form" class="hero ">
+  <div class="hero-content flex-col lg:flex-row-reverse">
+   
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Amount</label>
+          <input id="add-money" type="number" class="input " required  placeholder="Amount" />
+          <label class="label">Pin</label>
+          <input id="add-pin" type="password" class="input" required placeholder="Pin" />
+          <button id="btn-add-money" class="btn btn-neutral mt-4">Add Money</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>   
+</div>
+ <!-- cash out -->
+   <div id="cash-out-form" class="hero  hidden ">
+  <div class="hero-content flex-col lg:flex-row-reverse">
+   
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Amount</label>
+          <input id="cash-out" type="number" class="input " required  placeholder="Amount" />
+          <label class="label">Pin</label>
+          <input id="out-pin" type="password" class="input" required placeholder="Pin" />
+          <button id="btn-cash-out" class="btn btn-neutral mt-4">Cash Out</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+    </main>
+    <script src="home.js"></script>
+    <script src="cashout.js"></script>
+    <script src="toggel.js"></script>
+</body>
+</html>
